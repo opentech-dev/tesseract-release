@@ -66,7 +66,9 @@ images, logos, fonts and video. Everything it makes opens in an editor, so you c
   functions, charts and pivot tables), and a [PDF editor](https://tesseract.dev/tools/pdf/) that edits, signs,
   merges and converts to Word. The AI agent works in the open file with you.
 - **Presentations:** the [presentation maker](https://tesseract.dev/tools/presentations/) researches with sources,
-  shows a plan, and builds the slides with speaker notes. Download them as PowerPoint, PDF or a web page.
+  shows a plan, and builds the slides with speaker notes. Download them as PowerPoint, PDF or a web page. Your own
+  PowerPoint files (.pptx, .pptm, .potx, .ppsx) open in a slide editor: press Edit to change text, shapes, pictures,
+  tables and slides, and Save writes the same file. Older .ppt and .odp files open for viewing only.
 - **Video and pictures:** a [video editor](https://tesseract.dev/tools/video-editor/) with a full timeline, multicam,
   colour grading, captions and editing by transcript, and a layered
   [photo editor](https://tesseract.dev/tools/photo-editor/).
@@ -103,9 +105,10 @@ charge on top. It installs OpenAI Codex with npm (Node.js must be on the compute
 computer. [tesseract.dev/agents/codex](https://tesseract.dev/agents/codex/) ·
 [tesseract.dev/chatgpt](https://tesseract.dev/chatgpt/)
 
-**Is there a free Excel or Word alternative with AI?**
+**Is there a free Excel, Word or PowerPoint alternative with AI?**
 Yes. Tesseract's spreadsheet opens Excel, Numbers, OpenDocument and CSV files, and its word processor keeps pages,
-styles, tables, track changes and comments in .docx files. An AI agent works in the same file, on your own computer.
+styles, tables, track changes and comments in .docx files. PowerPoint .pptx files open and save in its slide editor.
+An AI agent works in the same file, on your own computer.
 [tesseract.dev/tools/spreadsheet](https://tesseract.dev/tools/spreadsheet/) ·
 [tesseract.dev/tools/word](https://tesseract.dev/tools/word/)
 
